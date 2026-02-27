@@ -1,0 +1,310 @@
+Feb 26, 2026 12:37:03 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 12:38:03 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 2:16:24 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 2:17:47 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 2:17:51 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 2:17:51 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42244 | Allocation Status: Unassigned
+Feb 26, 2026 2:17:51 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42201 | Allocation Status: -
+Feb 26, 2026 2:17:51 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41151 | Allocation Status: Unassigned
+Feb 26, 2026 2:17:51 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41690 | Allocation Status: Unassigned
+Feb 26, 2026 2:17:51 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42240 | Allocation Status: Unassigned
+Feb 26, 2026 2:17:51 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41651 | Allocation Status: Unassigned
+Feb 26, 2026 2:17:51 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41431 | Allocation Status: Fulfillment
+Feb 26, 2026 2:17:51 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42109 | Allocation Status: Unassigned
+Feb 26, 2026 2:17:51 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 40920 | Allocation Status: Unassigned
+Feb 26, 2026 2:17:51 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41952 | Allocation Status: ECOM
+Feb 26, 2026 2:17:51 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 40962 | Allocation Status: Stella
+Feb 26, 2026 2:17:51 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 40748 | Allocation Status: Williams-Sonoma Inc.
+Feb 26, 2026 2:17:51 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41638 | Allocation Status: Merchandizing
+Feb 26, 2026 2:17:51 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42229 | Allocation Status: Unassigned
+Feb 26, 2026 2:17:51 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41905 | Allocation Status: Albertsons Bench
+Feb 26, 2026 2:17:51 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41193 | Allocation Status: WebPOS
+Feb 26, 2026 2:17:51 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42178 | Allocation Status: Unassigned
+Feb 26, 2026 2:17:51 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41660 | Allocation Status: Unassigned
+Feb 26, 2026 2:17:51 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42014 | Allocation Status: Unassigned
+Feb 26, 2026 2:17:51 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42234 | Allocation Status: Unassigned
+Feb 26, 2026 2:17:51 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41065 | Allocation Status: WebPOS
+Feb 26, 2026 2:17:51 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42130 | Allocation Status: -
+Feb 26, 2026 2:17:51 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42197 | Allocation Status: Enterprise Promotions
+Feb 26, 2026 2:17:51 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 40452 | Allocation Status: Unassigned
+Feb 26, 2026 2:17:51 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41101 | Allocation Status: Offer Management
+Feb 26, 2026 2:17:51 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41965 | Allocation Status: Unassigned
+Feb 26, 2026 2:17:51 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42219 | Allocation Status: Nisum Consulting PVT LTD Bench
+Feb 26, 2026 2:17:51 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41865 | Allocation Status: Merchandizing
+Feb 26, 2026 2:17:51 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42238 | Allocation Status: Unassigned
+Feb 26, 2026 2:17:51 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41869 | Allocation Status: Merchandizing
+Feb 26, 2026 2:17:51 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 40608 | Allocation Status: Inventory Management
+Feb 26, 2026 2:17:51 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 16308 | Allocation Status: Williams-Sonoma Inc. Bench
+Feb 26, 2026 2:17:51 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Total Updated Count: 32
+Feb 26, 2026 2:20:35 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 2:20:39 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 2:20:39 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42244 | Allocation Status: Unassigned
+Feb 26, 2026 2:20:39 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42201 | Allocation Status: -
+Feb 26, 2026 2:20:39 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41151 | Allocation Status: Unassigned
+Feb 26, 2026 2:20:39 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41690 | Allocation Status: Unassigned
+Feb 26, 2026 2:20:39 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42240 | Allocation Status: Unassigned
+Feb 26, 2026 2:20:39 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41651 | Allocation Status: Unassigned
+Feb 26, 2026 2:20:39 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41431 | Allocation Status: Fulfillment
+Feb 26, 2026 2:20:39 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42109 | Allocation Status: Unassigned
+Feb 26, 2026 2:20:39 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 40920 | Allocation Status: Unassigned
+Feb 26, 2026 2:20:39 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41952 | Allocation Status: ECOM
+Feb 26, 2026 2:20:39 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 40962 | Allocation Status: Stella
+Feb 26, 2026 2:20:39 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 40748 | Allocation Status: Williams-Sonoma Inc.
+Feb 26, 2026 2:20:39 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41638 | Allocation Status: Merchandizing
+Feb 26, 2026 2:20:39 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42229 | Allocation Status: Unassigned
+Feb 26, 2026 2:20:39 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41905 | Allocation Status: Albertsons Bench
+Feb 26, 2026 2:20:39 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41193 | Allocation Status: WebPOS
+Feb 26, 2026 2:20:39 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42178 | Allocation Status: Unassigned
+Feb 26, 2026 2:20:39 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41660 | Allocation Status: Unassigned
+Feb 26, 2026 2:20:39 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42014 | Allocation Status: Unassigned
+Feb 26, 2026 2:20:39 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42234 | Allocation Status: Unassigned
+Feb 26, 2026 2:20:39 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41065 | Allocation Status: WebPOS
+Feb 26, 2026 2:20:39 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42130 | Allocation Status: -
+Feb 26, 2026 2:20:39 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42197 | Allocation Status: Enterprise Promotions
+Feb 26, 2026 2:20:39 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 40452 | Allocation Status: Unassigned
+Feb 26, 2026 2:20:39 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41101 | Allocation Status: Offer Management
+Feb 26, 2026 2:20:39 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41965 | Allocation Status: Unassigned
+Feb 26, 2026 2:20:39 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42219 | Allocation Status: Nisum Consulting PVT LTD Bench
+Feb 26, 2026 2:20:39 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41865 | Allocation Status: Merchandizing
+Feb 26, 2026 2:20:39 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42238 | Allocation Status: Unassigned
+Feb 26, 2026 2:20:39 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41869 | Allocation Status: Merchandizing
+Feb 26, 2026 2:20:39 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 40608 | Allocation Status: Inventory Management
+Feb 26, 2026 2:20:39 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 16308 | Allocation Status: Williams-Sonoma Inc. Bench
+Feb 26, 2026 2:20:39 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Total Updated Count: 32
+Feb 26, 2026 2:22:31 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 2:22:34 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 2:22:35 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Total Updated Count: 0
+Feb 26, 2026 2:47:57 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 2:48:00 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 2:48:00 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Total Updated Count: 0
+Feb 26, 2026 2:49:33 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 2:49:37 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 2:49:37 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Total Updated Count: 0
+Feb 26, 2026 2:53:21 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 2:53:24 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 2:53:24 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Total Updated Count: 0
+Feb 26, 2026 2:57:34 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 2:58:14 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 2:58:17 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 2:58:17 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42046 | Allocation Status: AVAILABLE
+Feb 26, 2026 2:58:17 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41986 | Allocation Status: AVAILABLE
+Feb 26, 2026 2:58:17 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42184 | Allocation Status: AVAILABLE
+Feb 26, 2026 2:58:17 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Total Updated Count: 3
+Feb 26, 2026 2:59:22 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 2:59:26 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 2:59:26 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42046 | Allocation Status: AVAILABLE
+Feb 26, 2026 2:59:26 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41986 | Allocation Status: AVAILABLE
+Feb 26, 2026 2:59:26 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42184 | Allocation Status: AVAILABLE
+Feb 26, 2026 2:59:26 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 16555 | Allocation Status: BILLABLE
+Feb 26, 2026 2:59:26 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Total Updated Count: 4
+Feb 26, 2026 3:02:49 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 3:02:52 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 3:02:52 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42244 | Allocation Status: Unassigned
+Feb 26, 2026 3:02:52 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42201 | Allocation Status: -
+Feb 26, 2026 3:02:52 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41151 | Allocation Status: Unassigned
+Feb 26, 2026 3:02:52 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41690 | Allocation Status: Unassigned
+Feb 26, 2026 3:02:52 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42240 | Allocation Status: Unassigned
+Feb 26, 2026 3:02:52 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41651 | Allocation Status: Unassigned
+Feb 26, 2026 3:02:52 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41431 | Allocation Status: Fulfillment
+Feb 26, 2026 3:02:52 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42109 | Allocation Status: Unassigned
+Feb 26, 2026 3:02:52 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 40920 | Allocation Status: Unassigned
+Feb 26, 2026 3:02:52 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41952 | Allocation Status: ECOM
+Feb 26, 2026 3:02:52 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 40962 | Allocation Status: Stella
+Feb 26, 2026 3:02:52 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 40748 | Allocation Status: Williams-Sonoma Inc.
+Feb 26, 2026 3:02:52 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41638 | Allocation Status: Merchandizing
+Feb 26, 2026 3:02:52 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42229 | Allocation Status: Unassigned
+Feb 26, 2026 3:02:52 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41905 | Allocation Status: Albertsons Bench
+Feb 26, 2026 3:02:52 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41193 | Allocation Status: WebPOS
+Feb 26, 2026 3:02:52 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42178 | Allocation Status: Unassigned
+Feb 26, 2026 3:02:52 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41660 | Allocation Status: Unassigned
+Feb 26, 2026 3:02:52 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42014 | Allocation Status: Unassigned
+Feb 26, 2026 3:02:52 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42234 | Allocation Status: Unassigned
+Feb 26, 2026 3:02:52 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41065 | Allocation Status: WebPOS
+Feb 26, 2026 3:02:52 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42130 | Allocation Status: -
+Feb 26, 2026 3:02:52 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42197 | Allocation Status: Enterprise Promotions
+Feb 26, 2026 3:02:52 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 40452 | Allocation Status: Unassigned
+Feb 26, 2026 3:02:52 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41101 | Allocation Status: Offer Management
+Feb 26, 2026 3:02:52 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41965 | Allocation Status: Unassigned
+Feb 26, 2026 3:02:52 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42219 | Allocation Status: Nisum Consulting PVT LTD Bench
+Feb 26, 2026 3:02:52 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41865 | Allocation Status: Merchandizing
+Feb 26, 2026 3:02:52 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 42238 | Allocation Status: Unassigned
+Feb 26, 2026 3:02:52 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 41869 | Allocation Status: Merchandizing
+Feb 26, 2026 3:02:52 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 40608 | Allocation Status: Inventory Management
+Feb 26, 2026 3:02:52 PM com.bench.service.Allocation.services.BenchAllocationStatusService lambda$main$0
+INFO: Employee ID: 16308 | Allocation Status: Williams-Sonoma Inc. Bench
+Feb 26, 2026 3:02:52 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Total Updated Count: 32
+Feb 26, 2026 3:03:08 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 3:03:11 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 3:03:11 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Total Updated Count: 0
+Feb 26, 2026 3:03:28 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 3:08:17 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 3:08:17 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Total Updated Count: 0
+Feb 26, 2026 3:12:45 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 3:12:49 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 3:12:49 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Total Updated Count: 0
+Feb 26, 2026 3:14:40 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 3:14:43 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 3:14:43 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Total Updated Count: 0
+Feb 26, 2026 3:18:55 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 3:22:49 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 3:27:19 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Total Updated Count: 0
+Feb 26, 2026 3:27:29 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 3:27:32 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 3:27:32 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Total Updated Count: 0
+Feb 26, 2026 3:27:37 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 3:27:41 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Updated Employee Details
+Feb 26, 2026 3:27:41 PM com.bench.service.Allocation.services.BenchAllocationStatusService main
+INFO: Total Updated Count: 0
