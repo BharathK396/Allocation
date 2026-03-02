@@ -1,4 +1,3 @@
-/*
 package com.bench.service.Allocation.services;
 
 
@@ -6,6 +5,7 @@ import org.apache.poi.ss.usermodel.*;
 import org.apache.poi.xssf.usermodel.XSSFWorkbook;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.stereotype.Component;
 
@@ -22,14 +22,22 @@ public class BenchAllocationStatusService implements CommandLineRunner {
     private static final Logger logger =
             LoggerFactory.getLogger(BenchAllocationStatusService.class);
 
+    @Value("${bench.file1.path}")
+    private String file1Path;
+
+    @Value("${bench.file2.path}")
+    private String file2Path;
+// with column name:
     @Override
     public void run(String... args) throws Exception {
 
-        String file1Path = "C:/Users/vmandala/Downloads/Bench/file1.csv";
-        String file2Path = "C:/Users/vmandala/Downloads/Bench/file2.xlsx";
+        logger.info("File1 Path: {}", file1Path);
+        logger.info("File2 Path: {}", file2Path);
 
         Map<String, String> csvData = new HashMap<>();
         Map<String, String> updatedEmployees = new HashMap<>();
+        Map<String, String> availableCsvEmployees = new HashMap<>();
+        Map<String, String> notMatchedEmployees = new HashMap<>();
 
         logger.info("Starting Bench Allocation Job");
 
@@ -49,14 +57,18 @@ public class BenchAllocationStatusService implements CommandLineRunner {
             String line;
             while ((line = br.readLine()) != null) {
 
-                String[] columns = line.split(",");
-
-                String employeeId = columns[csvHeaderIndex.get("EMPLOYEE ID")].trim();
+                //  String[] columns = line.split(",");
+                String[] columns = line.split(",(?=(?:[^\"]*\"[^\"]*\")*[^\"]*$)", -1);
+                String employeeId = columns[csvHeaderIndex.get("EMP ID")].trim();
                 String allocationStatus = columns[csvHeaderIndex.get("ALLOCATION STATUS")].trim();
-                String employeeSkills = columns[csvHeaderIndex.get("EMPLOYEE SKILLS")].trim();
+                //    String employeeSkills = columns[csvHeaderIndex.get("EMPLOYEE SKILLS")].trim();
+
 
                 csvAllocationData.put(employeeId, allocationStatus);
-                csvSkillsData.put(employeeId, employeeSkills);
+                //   csvSkillsData.put(employeeId, employeeSkills);
+                if ("AVAILABLE".equalsIgnoreCase(allocationStatus)) {
+                    availableCsvEmployees.put(employeeId, allocationStatus);
+                }
             }
         }
 
@@ -77,14 +89,15 @@ public class BenchAllocationStatusService implements CommandLineRunner {
                 );
             }
 
-         //   Sheet sheet = workbook.getSheetAt(0);
+            //   Sheet sheet = workbook.getSheetAt(0);
 
             DataFormatter formatter = new DataFormatter();
 
-            int empIdCol = excelHeaderIndex.get("EMPLOYEE ID");
+            int empIdCol = excelHeaderIndex.get("EMP ID");
             int allocationCol = excelHeaderIndex.get("ALLOCATION STATUS");
-            int primarySkillCol = excelHeaderIndex.get("PRIMARY SKILL");
-
+            //  int primarySkillCol = excelHeaderIndex.get("Primary skill");
+            // Track matched employees
+            Map<String, Boolean> matchedEmployees = new HashMap<>();
             for (int i = 1; i <= sheet.getLastRowNum(); i++) {
 
                 Row row = sheet.getRow(i);
@@ -92,7 +105,7 @@ public class BenchAllocationStatusService implements CommandLineRunner {
 
                 String employeeId = formatter.formatCellValue(row.getCell(empIdCol)).trim();
                 String excelStatus = formatter.formatCellValue(row.getCell(allocationCol)).trim();
-                String primarySkill = formatter.formatCellValue(row.getCell(primarySkillCol)).trim();
+                //    String primarySkill = formatter.formatCellValue(row.getCell(primarySkillCol)).trim();
 
                 // Allocation update
                 if (csvAllocationData.containsKey(employeeId)) {
@@ -103,10 +116,13 @@ public class BenchAllocationStatusService implements CommandLineRunner {
                         row.getCell(allocationCol).setCellValue(csvStatus);
                         updatedEmployees.put(employeeId, csvStatus);
                     }
+                    if ("AVAILABLE".equalsIgnoreCase(excelStatus)) {
+                        matchedEmployees.put(employeeId, true);
+                    }
                 }
 
                 // Primary Skill update (only if empty)
-                if ((primarySkill == null || primarySkill.isBlank())
+               /* if ((primarySkill == null || primarySkill.isBlank())
                         && csvSkillsData.containsKey(employeeId)) {
 
                     String skillFromCsv = csvSkillsData.get(employeeId);
@@ -120,9 +136,15 @@ public class BenchAllocationStatusService implements CommandLineRunner {
 
                     logger.info("Updated Primary Skill for Employee ID: {} -> {}",
                             employeeId, skillFromCsv);
+                }*/
+            }
+            // Find Missing / Not Updated
+            for (String empId : availableCsvEmployees.keySet()) {
+
+                if (!matchedEmployees.containsKey(empId)) {
+                    notMatchedEmployees.put(empId, "AVAILABLE");
                 }
             }
-
             try (FileOutputStream fos = new FileOutputStream(file2Path)) {
                 workbook.write(fos);
             }
@@ -135,8 +157,14 @@ public class BenchAllocationStatusService implements CommandLineRunner {
                 logger.info("Employee ID: {} | Allocation Status: {}", empId, status)
         );
 
+        // STEP 4: Log Results
+        logger.info("Employees AVAILABLE in CSV but Missing/Not Updated in Excel:");
+
+        notMatchedEmployees.forEach((empId, status) ->
+                logger.info("Employee ID: {} | Allocation Status: {}", empId, status)
+        );
+
         logger.info("Total Updated Count: {}", updatedEmployees.size());
         logger.info("Bench Allocation Job Completed");
     }
 }
-*/

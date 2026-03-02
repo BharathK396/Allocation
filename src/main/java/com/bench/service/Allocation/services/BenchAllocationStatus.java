@@ -1,3 +1,4 @@
+/*
 package com.bench.service.Allocation.services;
 
 
@@ -34,6 +35,8 @@ public class BenchAllocationStatus implements CommandLineRunner {
 
         Map<String, String> csvData = new HashMap<>();
         Map<String, String> updatedEmployees = new HashMap<>();
+        Map<String, String> availableCsvEmployees = new HashMap<>();
+        Map<String, String> notMatchedEmployees = new HashMap<>();
 
         logger.info("Starting Bench Allocation Job");
         logger.info("Starting Bench Allocation Job");
@@ -58,6 +61,9 @@ public class BenchAllocationStatus implements CommandLineRunner {
                 String allocationStatus = columns[15].trim();
 
                 csvData.put(employeeId, allocationStatus);
+                if ("AVAILABLE".equalsIgnoreCase(allocationStatus)) {
+                    availableCsvEmployees.put(employeeId, allocationStatus);
+                }
             }
         }
 
@@ -68,7 +74,8 @@ public class BenchAllocationStatus implements CommandLineRunner {
             Sheet sheet = workbook.getSheetAt(0);
 
             DataFormatter formatter = new DataFormatter();
-
+// Track matched employees
+            Map<String, Boolean> matchedEmployees = new HashMap<>();
             for (int i = 1; i <= sheet.getLastRowNum(); i++) {
 
                 Row row = sheet.getRow(i);
@@ -86,9 +93,20 @@ public class BenchAllocationStatus implements CommandLineRunner {
                         row.getCell(6).setCellValue(csvStatus);
                         updatedEmployees.put(employeeId, csvStatus);
                     }
+                    if ("AVAILABLE".equalsIgnoreCase(excelStatus)) {
+                        matchedEmployees.put(employeeId, true);
+                    }
+                }
+
+
+            }
+// Find Missing / Not Updated
+            for (String empId : availableCsvEmployees.keySet()) {
+
+                if (!matchedEmployees.containsKey(empId)) {
+                    notMatchedEmployees.put(empId, "AVAILABLE");
                 }
             }
-
             try (FileOutputStream fos = new FileOutputStream(file2Path)) {
                 workbook.write(fos);
             }
@@ -103,5 +121,16 @@ public class BenchAllocationStatus implements CommandLineRunner {
 
         logger.info("Total Updated Count: {}", updatedEmployees.size());
         logger.info("Bench Allocation Job Completed");
+
+        // STEP 4: Log Results
+        logger.info("Employees AVAILABLE in CSV but Missing/Not Updated in Excel:");
+
+        notMatchedEmployees.forEach((empId, status) ->
+                logger.info("Employee ID: {} | Allocation Status: {}", empId, status)
+        );
+
+        logger.info("Total Count: {}", notMatchedEmployees.size());
+        logger.info("Bench Allocation Job Completed");
     }
 }
+*/
